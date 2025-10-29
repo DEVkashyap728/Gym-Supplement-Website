@@ -1,0 +1,324 @@
+ /*---------------SHOP BY LEVEL--------------*/
+.header{
+margin-top:-6px;
+	
+}
+.container{
+
+display:flex;
+column-gap:50px;
+}
+
+.box1{
+
+margin-left:10px;
+padding: 10px;
+height:250px;
+width:250px;
+
+}
+
+.box2{
+
+padding: 10px;
+height:250px;
+width:250px;
+
+}
+
+
+.box3{
+
+padding: 10px;
+height:250px;
+width:250px;
+
+}
+
+/*---------------SHOP BY LEVEL--------------*/
+
+
+
+
+
+/*---------------FITNESS BRACKET--------------*/
+.container1{
+
+display:flex;
+column-gap:45px;
+}
+
+.box-1{
+
+margin-TOP:-35px;
+margin-left:10px;
+height:100px;
+width:250px;
+
+}
+
+.box-2{
+
+margin-TOP:-35px;
+height:100px;
+width:250px;
+
+}
+
+.box-3{
+
+margin-TOP:-35px;
+height:100px;
+width:250px;
+
+}
+
+.box-4{
+
+margin-TOP:-35px;
+height:100px;
+width:250px;
+
+}
+/*---------------FITNESS BRACKET--------------*/
+
+.H-1{
+border: 2.5px solid black;
+
+height:100%px;
+width:75px;
+	
+}
+
+
+.H-2{
+/*border: 2.5px solid black;*/	
+margin-TOP:17.5px;
+margin-left:60px;
+height:40px;
+width:550px;
+}
+
+
+.H-3{
+
+margin-TOP:30px;
+margin-left:300px;
+height:65px;
+width:65px;
+	
+	
+}
+.H-4{
+/*border: 2.5px solid black;*/
+margin-TOP:14.5px;
+margin-left:-18px;
+height:32px;
+width:140px;
+
+	
+	
+}
+.button
+{
+height:32px;
+width:140px;
+border: 2px solid #660600;	
+border-radius: 35px;
+font-size: 16px;
+outline: none;
+
+}
+
+.button:focus
+{
+border-color: #660600;
+box-shadow: 0 0 10px 3px #000000;
+	
+}
+
+#search-input {
+  width: 100%;
+  height: 36px;
+  padding: 0 10px;
+  border: 2px solid #660600;
+  border-radius: 40px;
+  font-size: 16px;
+  outline: none;
+}
+
+#search-input:focus {
+  border-color: #660600;
+  box-shadow: 0 0 10px 3px #000000;
+}
+
+/*-----------------------------------------------------------------------
+MENU
+--------------------------------------------*/
+
+.menu{
+
+display:flex;
+column-gap:50px;
+}
+
+.menu1{
+/*border: 2.5px solid black;*/
+margin-left:100px;
+padding: 10px;
+height:5px;
+width:120px;
+
+
+}
+
+
+
+.menu2{
+
+margin-left:50px;
+padding: 10px;
+height:5px;
+width:120px;
+
+}
+.menu3{
+
+margin-left:50px;
+padding: 10px;
+height:5px;
+width:120px;
+
+}
+.menu4{
+
+margin-left:50px;
+padding: 10px;
+height:5px;
+width:120px;
+
+}
+
+.menu5{
+
+margin-left:50px;
+
+
+padding: 10px;
+height:5px;
+width:120px;
+
+}
+
+/*-----------------------------------------------------------------------
+MENU DEATAIL
+--------------------------------------------*/
+.button-menu
+{
+height:32px;
+width:140px;
+border: 1px solid rgb(1,243,165);	
+border-radius: 35px;
+font-size: 16px;
+outline: none;
+margin-left:-9px;
+margin-top:-11.5px;
+
+}
+
+.button-menu:focus
+{
+border-color:rgb(1,243,165);
+box-shadow: 0 0 5px 2px rgb(1,243,165);
+	
+}
+
+.text-menu{
+	
+	margin-top:5.5px;
+	color:rgb(1,7,14);
+}
+
+
+/*-------------------------------------------------------------
+photos
+*/
+.photos
+{
+height: 109%;
+ width: 109%;
+ margin-left:-9.351px;
+ margin-top:-9.4px;
+ border: 5px solid rgb(113,238,242);
+}
+
+.PHOTOS-PRICE
+{
+	border: 5px solid rgb(255,255,255);
+	border-radius: 45PX;
+}
+
+/*----------------------------
+lable
+*/
+.about {
+    border: 2px solid black;
+    height: 600px;
+    width: 1316px;
+    background-image: url("ABOUT.png");
+    background-size: 120%;
+}
+
+
+/*--------------
+ABOUT-
+*/
+
+.PRAGRAPH
+{
+	
+	color:white;
+	
+	font-size: 30px;
+	margin-top:-2px;
+	text-align: center;
+}
+
+.ABOUT_container
+{
+	
+display:flex;
+column-gap:40px;
+
+}
+
+.ABOUT_container1
+{
+	
+	margin-left:40px;
+	padding: 10px;
+	height:500px;
+	width:130px;
+}
+.ABOUT_container2
+{
+	
+
+	margin-left:100px;
+	padding: 10px;
+	height:500px;
+	width:130px;
+	
+	
+}
+.ABOUT_container3
+{
+	
+	/*border: 2.5px solid rgb(255,255,255);*/
+	margin-left:100px;
+	padding: 10px;
+	height:500px;
+	width:130px;
+	
+	
+}
